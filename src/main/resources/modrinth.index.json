@@ -1,0 +1,22 @@
+{
+  "formatVersion": 1,
+  "game": "minecraft",
+  "versionId": "cozy-hearth-1.0.0",
+  "name": "Cozy Hearth",
+  "summary": "A cozy Vanilla+ pack for Minecraft 26.3 (Fabric): farming, villages, building, QoL and performance.",
+  "files": [],
+  "dependencies": [
+    {
+      "id": "minecraft",
+      "version": "26.3"
+    },
+    {
+      "id": "fabric-loader",
+      "version": ">=0.20.1"
+    },
+    {
+      "id": "fabric-api",
+      "version": "*"
+    }
+  ]
+}

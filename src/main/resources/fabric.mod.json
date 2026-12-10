@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "cozycore",
+  "version": "1.0.0",
+  "name": "Cozy Core",
+  "description": "Companion tweaks for the Cozy Hearth vanilla+ modpack: welcome message, cozy campfire radius boost config and the pack info command /cozy.",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.cozyhearth.cozycore.CozyCoreMod"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.20.1",
+    "minecraft": "~26.3",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}
